@@ -2,8 +2,7 @@ schema_version: 1
 
 context:
   name: sahi
-  version: "0.14.2"
-  python_min: '3.10'
+  version: "0.16.0"
 
 package:
   name: ${{ name|lower }}
@@ -11,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/sahi-${{ version }}.tar.gz
-  sha256: d2c36becc2fbf935ce8fa81cf2560fb7bce6861ebcf70cb19267d538d884feeb
+  sha256: b1eec538404e63f11ffbc999d79725d9e16190820958e7c8da136f7883ed7ffc
 
 build:
   number: 0
@@ -27,15 +26,12 @@ requirements:
     - python ${{ python_min }}.*
     - hatchling
   run:
-    - click
     - fire
-    - matplotlib-base
     - numpy
-    - pillow >=8.2.0
+    - pillow >=10.0.0
     - py-opencv >=4.12.0.88
     - python >=${{ python_min }}
     - pyyaml
-    - requests
     - shapely >=2.0.0
     - tqdm >=4.48.2
     # IMPORTANT: please use py-opencv, not opencv, see
