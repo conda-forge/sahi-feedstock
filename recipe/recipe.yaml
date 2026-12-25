@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: sahi
-  version: "0.17.0"
+  version: "0.18.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/sahi-${{ version }}.tar.gz
-  sha256: a95ffb0a0b44a9012ecefbde7cf510abe676965e53a5a756dc1589762218152e
+  sha256: 0b462e30834b4e56faa958c795b6491c43006e4ff5dc240cfda2e22d551b2528
 
 build:
   number: 0
@@ -26,14 +26,11 @@ requirements:
     - python ${{ python_min }}.*
     - hatchling
   run:
-    - fire
     - numpy
     - pillow >=10.0.0
     - py-opencv >=4.12.0.88
     - python >=${{ python_min }}
-    - pyyaml
     - shapely >=2.0.0
-    - tqdm >=4.48.2
     # IMPORTANT: please use py-opencv, not opencv, see
     # https://github.com/conda-forge/sahi-feedstock/pull/58#discussion_r1674766023
 tests:
