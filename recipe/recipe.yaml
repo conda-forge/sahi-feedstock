@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: sahi
-  version: "0.20.2"
+  version: "0.20.3"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/sahi-${{ version }}.tar.gz
-  sha256: 00db7e4e8a57aaab7687546a0aeb7ae68085b150e760cd562d907e6eb0d762d3
+  sha256: f45aea226c823df78579a6a88d5bd47608405e2f9af1362c9ff4914e66de5835
 
 build:
   number: 0
